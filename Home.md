@@ -24,9 +24,9 @@ Leitarvél mun vera hægra meginn í rammanum sem leifir þér að leita af minn
 
 Bannerinn mun innihalda dagsetningu og tíma vinstra meginn.
 
-- Kristinn og Sigurður
-
 Markhópur vefsíðunar er allt Ísland.
 Tilgangur hennar er að gera minningargreinar aðgengilegri, gjaldlausar og fallegri.
 
 Fyrirmyndir síðunar eru engar sérstakar hinsvegar eru dagblöð fortíðarinnar útlitslega fyrirmyndirnar.
+
+- Kristinn og Sigurður
